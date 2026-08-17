@@ -5,7 +5,12 @@ Favor utilizar as respectivas pastas para postar os trabalhos de cada unidade.
 
 Alunos:  
 
+- Aline Sabel  
+- Henrique André Oneda  
+
 Assunto:  
+
+  Realidade Virtual Imersiva  
 
 ## [Atividades da Unidade 1](unidade_1 "Atividades da Unidade 1")  
 
