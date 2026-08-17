@@ -5,12 +5,11 @@ Favor utilizar as respectivas pastas para postar os trabalhos de cada unidade.
 
 Alunos:  
 
-- Aline Sabel  
-- Henrique André Oneda  
+- Bernardo Chiamolera  
+- Letícia Fruet  
+- Thierry Henry Zancanaro da Silva  
 
-Assunto:  
-
-  Realidade Virtual Imersiva  
+Assunto: Realidade Virtual Aumentada  
 
 ## [Atividades da Unidade 1](unidade_1 "Atividades da Unidade 1")  
 
