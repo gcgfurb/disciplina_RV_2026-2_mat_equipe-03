@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="Furbot" targetId="924365e7aa5948b5b7c38691b3766b60" version="14.0" toolVersion="11.4.4" bbox="-0.0426884 -0.10174 -0.0706921 0.044922 0.0537403 0.00527551" upVector="0 1 0" previewImage="924365e7aa5948b5b7c38691b3766b60_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="Furbots_assembly" assemblyId="5e63dc70943e4dd19db97f94f29bf346">
+<Part name="Furbot" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="Direita_Frente" translation="0.0223398 -0.0175966 0.378501" rotation="AD: 0.999875 -0.0453856 0.374751 192.928" image="Furbot_Direita_Frente.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="Direita_Costas" translation="0.0254624 -0.0273843 0.42323" rotation="AD: 0.986448 -0.184155 1.977 184.746" image="Furbot_Direita_Costas.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="Esquerda_Costas" translation="-0.0218278 -0.0278485 0.427332" rotation="AD: -0.975715 -0.233888 2.68972 176.614" image="Furbot_Esquerda_Costas.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="Esquerda_Frente" translation="-0.0225262 -0.0215157 0.381442" rotation="AD: 0.999967 0.0209093 -0.418819 185.272" image="Furbot_Esquerda_Frente.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="Esquerda_Cima" translation="-0.0182977 0.0124982 0.373455" rotation="AD: 0.998686 0.193428 -0.323998 238.364" image="Furbot_Esquerda_Cima.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="Direita_Cima" translation="0.0214582 0.0109684 0.374802" rotation="AD: 0.99811 -0.215538 0.353591 238.762" image="Furbot_Direita_Cima.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="Direita_Costas_Cima" translation="0.0222993 -0.032914 0.399303" rotation="AD: 0.673056 -0.91882 1.62868 201.633" image="Furbot_Direita_Costas_Cima.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="Esquerda_Costas_Cima" translation="-0.0225805 -0.0334025 0.402823" rotation="AD: -0.677169 -0.877935 1.77933 161.89" image="Furbot_Esquerda_Costas_Cima.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>
