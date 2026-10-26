@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <QCARConfig>
     <Tracking>
-        <ImageTarget name="Tapete" size="0.841000 0.547214"/>
-        <ImageTarget name="Cubo.Back" size="0.050000 0.050000"/>
-        <ImageTarget name="Cubo.Right" size="0.050000 0.050000"/>
-        <ImageTarget name="Cubo.Bottom" size="0.050000 0.050000"/>
-        <ImageTarget name="Cubo.Front" size="0.050000 0.050000"/>
-        <ImageTarget name="Cubo.Top" size="0.050000 0.050000"/>
-        <ImageTarget name="Cubo.Left" size="0.050000 0.050000"/>
-        <MultiTarget name="Cubo">
-            <Part name="Cubo.Left" translation="-0.02500000037252903 0 0" rotation="AD: 0 1 0 -90"/>
-            <Part name="Cubo.Right" translation="0.02500000037252903 0 0" rotation="AD: 0 1 0 90"/>
-            <Part name="Cubo.Front" translation="0 0 0.02500000037252903" rotation="AD: 1 0 0 0"/>
-            <Part name="Cubo.Back" translation="0 0 -0.02500000037252903" rotation="AD: 0 1 0 180"/>
-            <Part name="Cubo.Top" translation="0 0.02500000037252903 0" rotation="AD: 1 0 0 -90"/>
-            <Part name="Cubo.Bottom" translation="0 -0.02500000037252903 0" rotation="AD: 1 0 0 90"/>
+        <ImageTarget name="tapete_marcador" size="1.189000 0.773647"/>
+        <ImageTarget name="CuboAR.Back" size="0.050000 0.050000"/>
+        <ImageTarget name="CuboAR.Right" size="0.050000 0.050000"/>
+        <ImageTarget name="CuboAR.Bottom" size="0.050000 0.050000"/>
+        <ImageTarget name="CuboAR.Front" size="0.050000 0.050000"/>
+        <ImageTarget name="CuboAR.Top" size="0.050000 0.050000"/>
+        <ImageTarget name="CuboAR.Left" size="0.050000 0.050000"/>
+        <MultiTarget name="CuboAR">
+            <Part name="CuboAR.Left" translation="-0.02500000037252903 0 0" rotation="AD: 0 1 0 -90"/>
+            <Part name="CuboAR.Right" translation="0.02500000037252903 0 0" rotation="AD: 0 1 0 90"/>
+            <Part name="CuboAR.Front" translation="0 0 0.02500000037252903" rotation="AD: 1 0 0 0"/>
+            <Part name="CuboAR.Back" translation="0 0 -0.02500000037252903" rotation="AD: 0 1 0 180"/>
+            <Part name="CuboAR.Top" translation="0 0.02500000037252903 0" rotation="AD: 1 0 0 -90"/>
+            <Part name="CuboAR.Bottom" translation="0 -0.02500000037252903 0" rotation="AD: 1 0 0 90"/>
         </MultiTarget>
     </Tracking>
 </QCARConfig>
