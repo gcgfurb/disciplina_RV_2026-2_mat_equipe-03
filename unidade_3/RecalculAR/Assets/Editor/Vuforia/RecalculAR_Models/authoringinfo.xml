@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<QCARInfo>
+    <TargetSet version="36.0" toolVersion="v7.4.3">
+        <ModelTarget name="LDTT_Dra_Sam" targetId="cc381569c6ea4981bcf1354936246e14" bbox="-0.0450265 0 -0.0378011 0.0450265 0.115913 0.0378011" version="14.0" toolVersion="v7.4.3" trackingMode="scan" upVector="0.0 1.0 0.0" optimizeTrackingFor="default" realisticTextures="yes" />
+        <ModelTarget name="Furbot" targetId="81a9c01bf4814508b77eebe5a107be5d" bbox="-0.0426884 -0.10174 -0.0706921 0.044922 0.0537403 0.00527551" version="14.0" toolVersion="v7.4.3" trackingMode="car" upVector="0.0 1.0 0.0" optimizeTrackingFor="default" realisticTextures="no" />
+    </TargetSet>
+    <Assembly name="LDTT_Dra_Sam" assemblyId="8321a798fc5844a099ea22920e365851">
+        <Part name="LDTT_Dra_Sam" translation="0 0 0" rotation="AD: 0 0 1 0" />
+        <EntryPoint name="(none)" trained="yes" />
+    </Assembly>
+    <Assembly name="Furbot" assemblyId="3f59d235111e4d0f88a7780126f870f7">
+        <Part name="Furbot" translation="0 0 0" rotation="AD: 0 0 1 0" />
+        <EntryPoint name="(none)" trained="yes" />
+    </Assembly>
+    <ModelTargetDatabase mtDBid="63236c19c49e4e1592ed0a38271497de" name="RecalculAR_Models" toolVersion="v7.4.3" version="36.0" />
+</QCARInfo>
