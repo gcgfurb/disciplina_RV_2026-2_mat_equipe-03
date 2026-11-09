@@ -284,6 +284,184 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!43 &137667525
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 6
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.5, y: 0, z: 0.5}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200020001000300
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 4
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 128
+    _typelessdata: 000000bf00000000000000bf000000000000803f000000000000803f0000803f000000bf000000000000003f000000000000803f000000000000803f000000000000003f00000000000000bf000000000000803f00000000000000000000803f0000003f000000000000003f000000000000803f000000000000000000000000
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0.5, y: 0, z: 0.5}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
 --- !u!43 &283833498
 Mesh:
   m_ObjectHideFlags: 0
@@ -833,7 +1011,25 @@ MonoBehaviour:
   mTargetName: CuboAR
   mDatasetName: Vuforia/RecalculAR.xml
   mCastedBehaviour: {fileID: 712221833}
-  mBaseMesh: {fileID: 1402436651}
+  mBaseMesh: {fileID: 833277019}
+--- !u!114 &712221839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 712221830}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1493616031, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.MultiTargetPreview
+  mObserverBehaviour: {fileID: 712221833}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: CuboAR
+  mDatasetName: Vuforia/RecalculAR.xml
+  mCastedBehaviour: {fileID: 712221833}
+  mBaseMesh: {fileID: 137667525}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -883,108 +1079,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &977265728 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6041026707933227778, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
-  m_PrefabInstance: {fileID: 5716664543935655983}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &977265730 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4210899831085574817, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
-  m_PrefabInstance: {fileID: 5716664543935655983}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 977265728}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -75151077, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetBehaviour
---- !u!114 &977265732
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 977265728}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
-  mObserverBehaviour: {fileID: 977265730}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: Furbot
-  mDatasetName: Vuforia/RecalculAR_Models.xml
-  mCastedBehaviour: {fileID: 977265730}
-  mModelTargetPreview: {fileID: 0}
---- !u!21 &1255861137
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: DepthMask_URP
-  m_Shader: {fileID: 4800000, guid: 9894afa5f3a5e4bbca625981beb1b20e, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats: []
-    m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!1 &1292105207 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6429574491863968803, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
-  m_PrefabInstance: {fileID: 8505669699978039456}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1292105210 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8522214610486951958, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
-  m_PrefabInstance: {fileID: 8505669699978039456}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1292105207}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -75151077, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetBehaviour
---- !u!114 &1292105212
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1292105207}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
-  mObserverBehaviour: {fileID: 1292105210}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: LDTT_Dra_Sam
-  mDatasetName: Vuforia/RecalculAR_Models.xml
-  mCastedBehaviour: {fileID: 1292105210}
-  mModelTargetPreview: {fileID: 0}
---- !u!43 &1402436651
+--- !u!43 &833277019
 Mesh:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1162,6 +1257,267 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &977265728 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6041026707933227778, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
+  m_PrefabInstance: {fileID: 5716664543935655983}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &977265730 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4210899831085574817, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
+  m_PrefabInstance: {fileID: 5716664543935655983}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977265728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -75151077, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetBehaviour
+--- !u!114 &977265732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977265728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
+  mObserverBehaviour: {fileID: 977265730}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: Furbot
+  mDatasetName: Vuforia/RecalculAR_Models.xml
+  mCastedBehaviour: {fileID: 977265730}
+  mModelTargetPreview: {fileID: 0}
+--- !u!114 &977265735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977265728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
+  mObserverBehaviour: {fileID: 977265730}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: Furbot
+  mDatasetName: Vuforia/RecalculAR_Models.xml
+  mCastedBehaviour: {fileID: 977265730}
+  mModelTargetPreview: {fileID: 0}
+--- !u!21 &1255861137
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: DepthMask_URP
+  m_Shader: {fileID: 4800000, guid: 9894afa5f3a5e4bbca625981beb1b20e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats: []
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!1 &1257093658
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1257093662}
+  - component: {fileID: 1257093661}
+  - component: {fileID: 1257093660}
+  - component: {fileID: 1257093659}
+  m_Layer: 0
+  m_Name: ImageTarget
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1257093659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257093658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 1257093661}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: quadrado_tapete
+  mDatasetName: Vuforia/RecalculAR.xml
+  mCastedBehaviour: {fileID: 1257093661}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
+--- !u!114 &1257093660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257093658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 886328de6a5c14cbb85854fdf1a5085b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: VuforiaScripts::DefaultObserverEventHandler
+  StatusFilter: 1
+  UsePoseSmoothing: 0
+  AnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 3.3333333
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.3
+      value: 1
+      inSlope: 3.3333333
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  OnTargetFound:
+    m_PersistentCalls:
+      m_Calls: []
+  OnTargetLost:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1257093661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257093658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
+  PreviewVisible: 1
+  RuntimeOcclusion: 0
+  RuntimeCollider: 0
+  mTrackableName: quadrado_tapete
+  mInitializedInEditor: 1
+  mDataSetPath: Vuforia/RecalculAR.xml
+  mAspectRatio: 0.9944
+  mImageTargetType: 0
+  mWidth: 0.08
+  mHeight: 0.079552
+  mRuntimeTexture: {fileID: 0}
+  mMotionHint: 1
+  mTrackingOptimization: 0
+  mTrackingOptimizationNeedsUpgrade: 0
+  mPreview: {fileID: 1257093659}
+--- !u!4 &1257093662
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257093658}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.41, y: 0.0025, z: -0.33}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1292105207 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6429574491863968803, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
+  m_PrefabInstance: {fileID: 8505669699978039456}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1292105210 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8522214610486951958, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
+  m_PrefabInstance: {fileID: 8505669699978039456}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1292105207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -75151077, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetBehaviour
+--- !u!114 &1292105212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1292105207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
+  mObserverBehaviour: {fileID: 1292105210}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: LDTT_Dra_Sam
+  mDatasetName: Vuforia/RecalculAR_Models.xml
+  mCastedBehaviour: {fileID: 1292105210}
+  mModelTargetPreview: {fileID: 0}
+--- !u!114 &1292105215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1292105207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
+  mObserverBehaviour: {fileID: 1292105210}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: LDTT_Dra_Sam
+  mDatasetName: Vuforia/RecalculAR_Models.xml
+  mCastedBehaviour: {fileID: 1292105210}
+  mModelTargetPreview: {fileID: 0}
 --- !u!43 &1528555014
 Mesh:
   m_ObjectHideFlags: 0
@@ -1534,7 +1890,7 @@ MonoBehaviour:
   m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetBehaviour
---- !u!114 &1659281960
+--- !u!114 &1659281963
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1786,7 +2142,7 @@ PrefabInstance:
     - target: {fileID: 5825264620843691295, guid: 074882e45e92584419d2a02834160667, type: 3}
       propertyPath: horizontalReference
       value: 
-      objectReference: {fileID: 1659281957}
+      objectReference: {fileID: 1257093661}
     - target: {fileID: 6681898569236997140, guid: 074882e45e92584419d2a02834160667, type: 3}
       propertyPath: m_Name
       value: CuboTarget
@@ -1855,6 +2211,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6681898569236997140, guid: 074882e45e92584419d2a02834160667, type: 3}
       insertIndex: -1
       addedObject: {fileID: 712221835}
+    - targetCorrespondingSourceObject: {fileID: 6681898569236997140, guid: 074882e45e92584419d2a02834160667, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 712221839}
   m_SourcePrefab: {fileID: 100100000, guid: 074882e45e92584419d2a02834160667, type: 3}
 --- !u!1001 &5716664543935655983
 PrefabInstance:
@@ -1887,7 +2246,7 @@ PrefabInstance:
     - target: {fileID: 4210899831085574817, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
       propertyPath: mPreview
       value: 
-      objectReference: {fileID: 977265732}
+      objectReference: {fileID: 0}
     - target: {fileID: 4210899831085574817, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
       propertyPath: RuntimeOcclusion
       value: 1
@@ -1969,6 +2328,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6041026707933227778, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
       insertIndex: -1
       addedObject: {fileID: 977265732}
+    - targetCorrespondingSourceObject: {fileID: 6041026707933227778, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 977265735}
   m_SourcePrefab: {fileID: 100100000, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
 --- !u!1001 &6025675169351102158
 PrefabInstance:
@@ -2046,10 +2408,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: TapeteTarget
       objectReference: {fileID: 0}
+    - target: {fileID: 4252989463142284923, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5967533123791427630, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2048735318}
+    - target: {fileID: 7531497502301727269, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+      propertyPath: mPreview
+      value: 
+      objectReference: {fileID: 1659281963}
     - target: {fileID: 7757492266493070589, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
       propertyPath: mHiddenRoot
       value: 
@@ -2065,12 +2435,13 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 261864226839956268, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
     - {fileID: 7757492266493070589, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 3230339634744430235, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3944491832403976177, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1659281960}
+      addedObject: {fileID: 1659281963}
   m_SourcePrefab: {fileID: 100100000, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
 --- !u!1001 &8505669699978039456
 PrefabInstance:
@@ -2095,7 +2466,7 @@ PrefabInstance:
     - target: {fileID: 8522214610486951958, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
       propertyPath: mPreview
       value: 
-      objectReference: {fileID: 1292105212}
+      objectReference: {fileID: 0}
     - target: {fileID: 8522214610486951958, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
       propertyPath: RuntimeOcclusion
       value: 1
@@ -2149,6 +2520,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6429574491863968803, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1292105212}
+    - targetCorrespondingSourceObject: {fileID: 6429574491863968803, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1292105215}
   m_SourcePrefab: {fileID: 100100000, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
@@ -2161,3 +2535,4 @@ SceneRoots:
   - {fileID: 1565982096724347234}
   - {fileID: 5716664543935655983}
   - {fileID: 8505669699978039456}
+  - {fileID: 1257093662}

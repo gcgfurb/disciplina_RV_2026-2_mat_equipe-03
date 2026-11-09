@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <QCARConfig>
     <Tracking>
+        <ImageTarget name="quadrado_tapete" size="0.080000 0.079552"/>
         <ImageTarget name="tapete_marcador" size="1.189000 0.773647"/>
-        <ImageTarget name="CuboAR.Back" size="0.050000 0.050000"/>
-        <ImageTarget name="CuboAR.Right" size="0.050000 0.050000"/>
-        <ImageTarget name="CuboAR.Bottom" size="0.050000 0.050000"/>
         <ImageTarget name="CuboAR.Front" size="0.050000 0.050000"/>
         <ImageTarget name="CuboAR.Top" size="0.050000 0.050000"/>
+        <ImageTarget name="CuboAR.Right" size="0.050000 0.050000"/>
         <ImageTarget name="CuboAR.Left" size="0.050000 0.050000"/>
+        <ImageTarget name="CuboAR.Back" size="0.050000 0.050000"/>
+        <ImageTarget name="CuboAR.Bottom" size="0.050000 0.050000"/>
         <MultiTarget name="CuboAR">
             <Part name="CuboAR.Left" translation="-0.02500000037252903 0 0" rotation="AD: 0 1 0 -90"/>
             <Part name="CuboAR.Right" translation="0.02500000037252903 0 0" rotation="AD: 0 1 0 90"/>
