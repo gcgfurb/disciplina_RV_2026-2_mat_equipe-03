@@ -590,7 +590,9 @@ GameObject:
   - component: {fileID: 8465979032265672428}
   - component: {fileID: 630627349962827890}
   - component: {fileID: 5825264620843691295}
-  - component: {fileID: 4915645426409583171}
+  - component: {fileID: 7987394524545575429}
+  - component: {fileID: 6961562093472595420}
+  - component: {fileID: 6401047710554518219}
   m_Layer: 0
   m_Name: CuboTarget
   m_TagString: Untagged
@@ -642,7 +644,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 4915645426409583171}
+  mPreview: {fileID: 6401047710554518219}
 --- !u!114 &630627349962827890
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -720,7 +722,56 @@ MonoBehaviour:
   minimumAlignment: 0.75
   stableSeconds: 0.2
   switchMargin: 0.08
---- !u!114 &4915645426409583171
+--- !u!114 &7987394524545575429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6681898569236997140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11b4a40a67bf81d4f8c1dbe0f3fb1a23, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AttachCubeObstacles
+  seletorDeFace: {fileID: 5825264620843691295}
+  tabuleiro: {fileID: 0}
+  faces:
+  - face: 0
+    conteudo: {fileID: 1822322197179955741}
+  - face: 1
+    conteudo: {fileID: 5567070152153674354}
+  - face: 2
+    conteudo: {fileID: 6993771110204130217}
+  - face: 3
+    conteudo: {fileID: 6898349652268860947}
+  - face: 4
+    conteudo: {fileID: 602066519058977812}
+  - face: 5
+    conteudo: {fileID: 1705653021705412279}
+  apoiarNoPlanoDoTabuleiro: 1
+  alturaSobreTabuleiro: 0
+  confirmarPerdaAposSegundos: 0.4
+  grade: {fileID: 0}
+--- !u!114 &6961562093472595420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6681898569236997140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1493616031, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.MultiTargetPreview
+  mObserverBehaviour: {fileID: 8465979032265672428}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: CuboAR
+  mDatasetName: Vuforia/RecalculAR.xml
+  mCastedBehaviour: {fileID: 8465979032265672428}
+  mBaseMesh: {fileID: 0}
+--- !u!114 &6401047710554518219
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
