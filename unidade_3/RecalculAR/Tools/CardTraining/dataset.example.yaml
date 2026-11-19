@@ -1,0 +1,7 @@
+# Real images and labels must be separated by capture session before augmentation.
+# Each split contains images/ and matching labels/ in YOLO bounding-box format.
+path: /absolute/path/to/dataset
+train: train/images
+val: val/images
+test: test/images
+names: [north, west, east, south]

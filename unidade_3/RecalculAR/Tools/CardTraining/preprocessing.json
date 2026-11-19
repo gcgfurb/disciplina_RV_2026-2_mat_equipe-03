@@ -1,0 +1,14 @@
+{
+  "architecture": "YOLOv8n-detect",
+  "labels": ["north", "west", "east", "south"],
+  "input": [1, 3, 640, 640],
+  "output": [1, 8, 8400],
+  "color": "RGB", "normalization": "divide by 255",
+  "resize": "aspect-preserving letterbox, centered, 114 padding",
+  "sampling": "bilinear half-pixel resize, rounded resized dimensions, centered integer padding; validate parity within byte rounding tolerance",
+  "confidence": 0.75, "candidate_confidence": 0.25,
+  "class_agnostic_nms_iou": 0.45,
+  "scan_area_bottom_left": [0.1, 0.35, 0.8, 0.3],
+  "required_consistent_results": 3,
+  "stale_seconds": 0.8
+}

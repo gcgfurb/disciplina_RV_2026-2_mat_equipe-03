@@ -1,0 +1,22 @@
+{
+  "north": {
+    "source": "Captura de tela 2026-11-19 190825.png",
+    "sha256": "08153431bcad67f5d7c9f940bcd866532864aa648bac3730c8a84a031902c1cb",
+    "crop": "complete supplied card, including printed border"
+  },
+  "south": {
+    "source": "Captura de tela 2026-11-19 190856.png",
+    "sha256": "3264e9dea2aab5e6a0c96a0ba7a442e5524881969eb7ce7cd7db8505868adfc8",
+    "crop": "complete supplied card, including printed border"
+  },
+  "east": {
+    "source": "Captura de tela 2026-11-19 190913.png",
+    "sha256": "23651131d27cd1ae7b26b37c865a0000789705080f4f19d92451e417368b9e72",
+    "crop": "complete supplied card, including printed border"
+  },
+  "west": {
+    "source": "Captura de tela 2026-11-19 190931.png",
+    "sha256": "3e15f31cf8b195144167753f553887fddaf75c8ee91ddb2d22617473c170372a",
+    "crop": "complete supplied card, including printed border"
+  }
+}

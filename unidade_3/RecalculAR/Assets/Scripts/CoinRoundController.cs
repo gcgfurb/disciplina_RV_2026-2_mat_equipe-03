@@ -96,10 +96,18 @@ public sealed class CoinRoundController : MonoBehaviour
             }
     }
 
+    public void CompleteValidated(ObserverBehaviour player)
+    {
+        if (!RodadaConcluida && !aguardandoSaida && TabuleiroRastreado() && regrasMovimento && regrasMovimento.CanCollect(player))
+            ConcluirRodada();
+    }
+
     private void ConcluirRodada()
     {
         if (RodadaConcluida) return;
         RodadaConcluida = true;
+        var turn = tabuleiro.GetComponent<CommandTurnController>();
+        if (turn) turn.CompleteRound();
         visualMoeda.enabled = false;
         colisorMoeda.enabled = false;
         foreach (var colisor in colisoresPersonagens) colisor.enabled = false;
