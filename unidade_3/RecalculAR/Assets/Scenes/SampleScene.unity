@@ -797,362 +797,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
   m_Asset: {fileID: 1275869026}
   m_ActionId: 15cef263-9014-4fd5-94d9-4e4a6234a6ef
---- !u!43 &548384656
-Mesh:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 12
-  m_SubMeshes:
-  - serializedVersion: 2
-    firstByte: 0
-    indexCount: 6
-    topology: 0
-    baseVertex: 0
-    firstVertex: 0
-    vertexCount: 4
-    localAABB:
-      m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 0.5, y: 0, z: 0.5}
-  m_Shapes:
-    vertices: []
-    shapes: []
-    channels: []
-    fullWeights: []
-  m_BindPose: []
-  m_BoneNameHashes: 
-  m_RootBoneNameHash: 0
-  m_BonesAABB: []
-  m_VariableBoneCountWeights:
-    m_Data: 
-  m_MeshCompression: 0
-  m_IsReadable: 1
-  m_KeepVertices: 1
-  m_KeepIndices: 1
-  m_IndexFormat: 0
-  m_IndexBuffer: 000001000200020001000300
-  m_VertexData:
-    serializedVersion: 3
-    m_VertexCount: 4
-    m_Channels:
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 3
-    - stream: 0
-      offset: 12
-      format: 0
-      dimension: 3
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 24
-      format: 0
-      dimension: 2
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    m_DataSize: 128
-    _typelessdata: 000000bf00000000000000bf000000000000803f000000000000803f0000803f000000bf000000000000003f000000000000803f000000000000803f000000000000003f00000000000000bf000000000000803f00000000000000000000803f0000003f000000000000003f000000000000803f000000000000000000000000
-  m_CompressedMesh:
-    m_Vertices:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UV:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Normals:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Tangents:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Weights:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_NormalSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_TangentSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_FloatColors:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_BoneIndices:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Triangles:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UVInfo: 0
-  m_LocalAABB:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0.5, y: 0, z: 0.5}
-  m_MeshUsageFlags: 0
-  m_CookingOptions: 30
-  m_BakedConvexCollisionMesh: 
-  m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
-  m_MeshOptimizationFlags: 1
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
-  m_MeshLodInfo:
-    serializedVersion: 2
-    m_LodSelectionCurve:
-      serializedVersion: 1
-      m_LodSlope: 0
-      m_LodBias: 0
-    m_NumLevels: 1
-    m_SubMeshes:
-    - serializedVersion: 2
-      m_Levels:
-      - serializedVersion: 1
-        m_IndexStart: 0
-        m_IndexCount: 0
---- !u!43 &564265448
-Mesh:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 12
-  m_SubMeshes:
-  - serializedVersion: 2
-    firstByte: 0
-    indexCount: 6
-    topology: 0
-    baseVertex: 0
-    firstVertex: 0
-    vertexCount: 4
-    localAABB:
-      m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 0.5, y: 0, z: 0.5}
-  m_Shapes:
-    vertices: []
-    shapes: []
-    channels: []
-    fullWeights: []
-  m_BindPose: []
-  m_BoneNameHashes: 
-  m_RootBoneNameHash: 0
-  m_BonesAABB: []
-  m_VariableBoneCountWeights:
-    m_Data: 
-  m_MeshCompression: 0
-  m_IsReadable: 1
-  m_KeepVertices: 1
-  m_KeepIndices: 1
-  m_IndexFormat: 0
-  m_IndexBuffer: 000001000200020001000300
-  m_VertexData:
-    serializedVersion: 3
-    m_VertexCount: 4
-    m_Channels:
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 3
-    - stream: 0
-      offset: 12
-      format: 0
-      dimension: 3
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 24
-      format: 0
-      dimension: 2
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    m_DataSize: 128
-    _typelessdata: 000000bf00000000000000bf000000000000803f000000000000803f0000803f000000bf000000000000003f000000000000803f000000000000803f000000000000003f00000000000000bf000000000000803f00000000000000000000803f0000003f000000000000003f000000000000803f000000000000000000000000
-  m_CompressedMesh:
-    m_Vertices:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UV:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Normals:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Tangents:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Weights:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_NormalSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_TangentSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_FloatColors:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_BoneIndices:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Triangles:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UVInfo: 0
-  m_LocalAABB:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0.5, y: 0, z: 0.5}
-  m_MeshUsageFlags: 0
-  m_CookingOptions: 30
-  m_BakedConvexCollisionMesh: 
-  m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
-  m_MeshOptimizationFlags: 1
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
-  m_MeshLodInfo:
-    serializedVersion: 2
-    m_LodSelectionCurve:
-      serializedVersion: 1
-      m_LodSlope: 0
-      m_LodBias: 0
-    m_NumLevels: 1
-    m_SubMeshes:
-    - serializedVersion: 2
-      m_Levels:
-      - serializedVersion: 1
-        m_IndexStart: 0
-        m_IndexCount: 0
 --- !u!114 &605637691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1295,25 +939,7 @@ BoxCollider:
   m_CorrespondingSourceObject: {fileID: 4005225113774875309, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
   m_PrefabInstance: {fileID: 5716664543935655983}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &977265743
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 977265728}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
-  mObserverBehaviour: {fileID: 977265730}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: Furbot
-  mDatasetName: Vuforia/RecalculAR_Models.xml
-  mCastedBehaviour: {fileID: 977265730}
-  mModelTargetPreview: {fileID: 0}
---- !u!114 &977265746
+--- !u!114 &977265740
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1740,6 +1366,184 @@ MonoBehaviour:
   m_Asset: {fileID: 1275869026}
   m_ActionId: 44b200b1-1557-4083-816c-b22cbdf77ddf
 --- !u!43 &1202382849
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 6
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.5, y: 0, z: 0.5}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200020001000300
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 4
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 128
+    _typelessdata: 000000bf00000000000000bf000000000000803f000000000000803f0000803f000000bf000000000000003f000000000000803f000000000000803f000000000000003f00000000000000bf000000000000803f00000000000000000000803f0000003f000000000000003f000000000000803f000000000000000000000000
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0.5, y: 0, z: 0.5}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
+--- !u!43 &1253606481
 Mesh:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2591,25 +2395,7 @@ BoxCollider:
   m_CorrespondingSourceObject: {fileID: 2022290978113678110, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
   m_PrefabInstance: {fileID: 8505669699978039456}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1292105223
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1292105207}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
-  mObserverBehaviour: {fileID: 1292105210}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: LDTT_Dra_Sam
-  mDatasetName: Vuforia/RecalculAR_Models.xml
-  mCastedBehaviour: {fileID: 1292105210}
-  mModelTargetPreview: {fileID: 0}
---- !u!114 &1292105226
+--- !u!114 &1292105220
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3234,7 +3020,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7531497502301727269, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
   m_PrefabInstance: {fileID: 6025675169351102158}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 6025675169351102159}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: -1631628248, guid: 8a9a760f95896c34689febc965510927, type: 3}
@@ -3599,15 +3385,14 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 7866410787796919659, guid: 074882e45e92584419d2a02834160667, type: 3}
     - {fileID: 6842910102359478242, guid: 074882e45e92584419d2a02834160667, type: 3}
+    - {fileID: 6961562093472595420, guid: 074882e45e92584419d2a02834160667, type: 3}
+    - {fileID: 6401047710554518219, guid: 074882e45e92584419d2a02834160667, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6681898569236997140, guid: 074882e45e92584419d2a02834160667, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1565982096724347251}
-    - targetCorrespondingSourceObject: {fileID: 6681898569236997140, guid: 074882e45e92584419d2a02834160667, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1565982096724347254}
+      addedObject: {fileID: 1565982096724347245}
   m_SourcePrefab: {fileID: 100100000, guid: 074882e45e92584419d2a02834160667, type: 3}
 --- !u!114 &1565982096724347241 stripped
 MonoBehaviour:
@@ -3631,7 +3416,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11b4a40a67bf81d4f8c1dbe0f3fb1a23, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttachCubeObstacles
---- !u!114 &1565982096724347251
+--- !u!114 &1565982096724347245
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3648,25 +3433,7 @@ MonoBehaviour:
   mTargetName: CuboAR
   mDatasetName: Vuforia/RecalculAR.xml
   mCastedBehaviour: {fileID: 712221833}
-  mBaseMesh: {fileID: 548384656}
---- !u!114 &1565982096724347254
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 712221830}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -1493616031, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.MultiTargetPreview
-  mObserverBehaviour: {fileID: 712221833}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: CuboAR
-  mDatasetName: Vuforia/RecalculAR.xml
-  mCastedBehaviour: {fileID: 712221833}
-  mBaseMesh: {fileID: 564265448}
+  mBaseMesh: {fileID: 1253606481}
 --- !u!1001 &5716664543935655983
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3738,15 +3505,14 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 5879653378211674948, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
     - {fileID: 2191816324411486015, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
+    - {fileID: 8308257397233892700, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
+    - {fileID: 8843324156551059156, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6041026707933227778, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 977265743}
-    - targetCorrespondingSourceObject: {fileID: 6041026707933227778, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 977265746}
+      addedObject: {fileID: 977265740}
   m_SourcePrefab: {fileID: 100100000, guid: 5b890fa5aa6b4dd48bfdb5a531795690, type: 3}
 --- !u!1001 &6025675169351102158
 PrefabInstance:
@@ -3820,6 +3586,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2048735318}
+    - target: {fileID: 7531497502301727269, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+      propertyPath: mPreview
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 7941605878186915130, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
       propertyPath: botaoReiniciar
       value: 
@@ -3890,21 +3660,100 @@ PrefabInstance:
       objectReference: {fileID: 1292105210}
     m_RemovedComponents:
     - {fileID: 4600247374010343828, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+    - {fileID: 8676428735013687357, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+    - {fileID: 2818433322702896361, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3944491832403976177, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6025675169351102166}
+    - targetCorrespondingSourceObject: {fileID: 3944491832403976177, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6025675169351102165}
+    - targetCorrespondingSourceObject: {fileID: 3944491832403976177, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6025675169351102164}
+    - targetCorrespondingSourceObject: {fileID: 3944491832403976177, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6025675169351102170}
   m_SourcePrefab: {fileID: 100100000, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+--- !u!1 &6025675169351102159 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3944491832403976177, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
+  m_PrefabInstance: {fileID: 6025675169351102158}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &6025675169351102163 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2980575342717292491, guid: d272ca82961c5784fb1d5c3ff420c111, type: 3}
   m_PrefabInstance: {fileID: 6025675169351102158}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 6025675169351102159}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2dc72734119fe7841a6ea6768e84e324, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BoardGrid
+--- !u!114 &6025675169351102164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6025675169351102159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b612701b0e3f11f4bb633d5c33f28c68, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CommandTurnUI
+--- !u!114 &6025675169351102165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6025675169351102159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d7d3ed4d4c58944b86077dde894ca23, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SentisCardRecognizer
+  modelAsset: {fileID: 5022602860645237092, guid: 5ae8017e8658ae94a9203a58d78131c0, type: 3}
+--- !u!114 &6025675169351102166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6025675169351102159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89a318926edcb4943ba88daf5b6746c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CommandTurnController
+  detectionConfidence: 0.75
+  suppressionIoU: 0.45
+  consistentResults: 3
+  staleSeconds: 0.8
+--- !u!114 &6025675169351102170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6025675169351102159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
+  mObserverBehaviour: {fileID: 1659281957}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: tapete_marcador
+  mDatasetName: Vuforia/RecalculAR.xml
+  mCastedBehaviour: {fileID: 1659281957}
+  mMeshFilter: {fileID: 0}
+  mMeshRenderer: {fileID: 0}
 --- !u!1001 &8505669699978039456
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3976,15 +3825,14 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 8473250814410431906, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
     - {fileID: 7873992085701010744, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
+    - {fileID: 7713300242196839962, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
+    - {fileID: 5067291154953403651, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6429574491863968803, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1292105223}
-    - targetCorrespondingSourceObject: {fileID: 6429574491863968803, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1292105226}
+      addedObject: {fileID: 1292105220}
   m_SourcePrefab: {fileID: 100100000, guid: 0843a22b06e611b478f15e94bfab0f74, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

@@ -19,7 +19,7 @@ public static class CommandSimulator
     public static CommandResult Evaluate(Vector2Int start, IReadOnlyList<CardDirection> commands,
         int columns, int rows, ISet<Vector2Int> blocked)
     {
-        if (commands == null || commands.Count < 1 || commands.Count > 3) throw new ArgumentException("Use 1–3 cards.");
+        if (commands == null || commands.Count < 1 || commands.Count > 3) throw new ArgumentException("Use 1\u20133 cards.");
         if (start.x < 0 || start.y < 0 || start.x >= columns || start.y >= rows || blocked.Contains(start))
             throw new ArgumentException("Invalid starting cell.");
         var r = new CommandResult { Destination = start };
