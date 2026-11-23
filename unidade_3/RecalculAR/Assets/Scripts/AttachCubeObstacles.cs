@@ -81,8 +81,6 @@ public sealed class AttachCubeObstacles : MonoBehaviour
 
     private void LateUpdate()
     {
-        var turn = tabuleiro ? tabuleiro.GetComponent<CommandTurnController>() : null;
-        if (turn && (turn.Locked || turn.State == CommandTurnState.RoundComplete)) { LimparCopiaPendente(); return; }
         if (!grade) grade = tabuleiro.GetComponent<BoardGrid>();
         bool boardTracked = tabuleiro.TargetStatus.Status == Status.TRACKED ||
             tabuleiro.TargetStatus.Status == Status.EXTENDED_TRACKED;
