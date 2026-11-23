@@ -4,8 +4,6 @@ using UnityEngine;
 using Vuforia;
 
 public enum CommandTurnState { Preparing, Scanning, AwaitingPlacement, Result, RoundComplete }
-[DisallowMultipleComponent]
-[RequireComponent(typeof(BoardMovementRules),typeof(BoardGrid))]
 [DefaultExecutionOrder(50)]
 public sealed class CommandTurnController : MonoBehaviour
 {
@@ -56,13 +54,12 @@ public sealed class CommandTurnController : MonoBehaviour
             var config=JsonUtility.FromJson<CardCalibration>(calibration.text);
             if(config.confidence>=.25f && config.confidence<=1f) Reader.ConfidenceThreshold=config.confidence;
         }
-        source=GetComponent<SentisCardRecognizer>();
-        if(!source) source=gameObject.AddComponent<SentisCardRecognizer>();
+        source=gameObject.AddComponent<SentisCardRecognizer>();
         source.Detections += OnDetections;
 #if UNITY_EDITOR
         editorSource.Detections += OnEditorDetections;
 #endif
-        if(!GetComponent<CommandTurnUI>()) gameObject.AddComponent<CommandTurnUI>();
+        gameObject.AddComponent<CommandTurnUI>();
     }
 #if UNITY_EDITOR
     void OnEditorDetections(IReadOnlyList<CardDetection> cards) {
@@ -86,11 +83,11 @@ public sealed class CommandTurnController : MonoBehaviour
         }
 #endif
     }
-    void BeginScan() { State=CommandTurnState.Scanning; Reader.Clear(); RevealTarget=false; goalAuthorized=false; Message="Organize 1\u20133 cartas e confirme a sequ\u00eancia."; }
+    void BeginScan() { State=CommandTurnState.Scanning; Reader.Clear(); RevealTarget=false; goalAuthorized=false; Message="Organize 1ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“3 cartas e confirme a sequÃƒÆ’Ã‚Âªncia."; }
     public void Select(int index) {
         if (Locked || State==CommandTurnState.RoundComplete || index<0 || index>=movement.PlayerCount) return;
         Selected=index; Reader.Clear(); goalAuthorized=false; RevealTarget=false; State=CommandTurnState.Preparing;
-        Message="Coloque o personagem na casa aceita (ou em um canto para come\u00e7ar).";
+        Message="Coloque o personagem na casa aceita (ou em um canto para comeÃƒÆ’Ã‚Â§ar).";
     }
     public void Run() {
         if (!CanRun) return;
@@ -100,16 +97,16 @@ public sealed class CommandTurnController : MonoBehaviour
             var cell=new Vector2Int(x,y); if(grid.IsBlocked(cell)) blocked.Add(cell);
         }
         var result=CommandSimulator.Evaluate(start,(CardDirection[])Reader.Sequence.Clone(),grid.Columns,grid.Rows,blocked);
-        if(!result.Valid) { Message=$"Comando {result.InvalidCommand+1} inv\u00e1lido: limite ou obst\u00e1culo. Troque as cartas."; return; }
+        if(!result.Valid) { Message=$"Comando {result.InvalidCommand+1} invÃƒÆ’Ã‚Â¡lido: limite ou obstÃƒÆ’Ã‚Â¡culo. Troque as cartas."; return; }
         Target=result.Destination; RevealTarget=false; State=CommandTurnState.AwaitingPlacement;
-        Message="Mova o personagem at\u00e9 a casa calculada e toque em Verificar.";
+        Message="Mova o personagem atÃƒÆ’Ã‚Â© a casa calculada e toque em Verificar.";
     }
     public void Check() {
         if(!CanCheck) return;
         RevealTarget=true;
-        if(movement.Current(Selected)!=Target) { Message=$"Ainda n\u00e3o. Destino: coluna {Target.x+1}, linha {Target.y+1}. Tente novamente."; return; }
+        if(movement.Current(Selected)!=Target) { Message=$"Ainda nÃƒÆ’Ã‚Â£o. Destino: coluna {Target.x+1}, linha {Target.y+1}. Tente novamente."; return; }
         movement.Commit(Selected,Target); State=CommandTurnState.Result;
-        Message="Correto! Toque em Pr\u00f3ximo turno.";
+        Message="Correto! Toque em PrÃƒÆ’Ã‚Â³ximo turno.";
         goalAuthorized=Target==grid.GoalTile; goalPlayer=Selected;
         if(goalAuthorized) foreach(var coin in GetComponentsInChildren<CoinRoundController>(true)) coin.CompleteValidated(movement.Player(Selected));
     }
@@ -117,7 +114,7 @@ public sealed class CommandTurnController : MonoBehaviour
     public void Cancel() {
         if(State!=CommandTurnState.AwaitingPlacement || recovering) return;
         recovering=true; Reader.Clear(); RevealTarget=false; goalAuthorized=false;
-        Message=$"Volte \u00e0 coluna {start.x+1}, linha {start.y+1} para cancelar.";
+        Message=$"Volte ÃƒÆ’Ã‚Â  coluna {start.x+1}, linha {start.y+1} para cancelar.";
     }
     public bool AllowsCollection(ObserverBehaviour player) => goalAuthorized && goalPlayer==Selected &&
         State==CommandTurnState.Result && player==movement.Player(Selected) && movement.AtAccepted(Selected) && Target==grid.GoalTile;

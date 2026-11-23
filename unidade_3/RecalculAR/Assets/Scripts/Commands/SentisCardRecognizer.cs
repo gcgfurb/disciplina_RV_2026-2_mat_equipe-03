@@ -4,13 +4,11 @@ using UnityEngine;
 using Unity.InferenceEngine;
 using Vuforia;
 
-[DisallowMultipleComponent]
 public sealed class SentisCardRecognizer : MonoBehaviour, ICardRecognitionSource
 {
     [SerializeField] ModelAsset modelAsset;
-    public bool ModelLoaded => worker!=null;
     public bool Available => worker!=null && registered;
-    public string Message { get; private set; } = "Modelo de reconhecimento indispon\u00edvel.";
+    public string Message { get; private set; } = "Modelo de reconhecimento indisponÃƒÂ­vel.";
     public event Action<IReadOnlyList<CardDetection>> Detections;
     public Texture2D Preview { get; private set; }
     Worker worker;
@@ -27,7 +25,6 @@ public sealed class SentisCardRecognizer : MonoBehaviour, ICardRecognitionSource
         if(!modelAsset) return;
         try { worker=new Worker(ModelLoader.Load(modelAsset),SystemInfo.supportsComputeShaders ? BackendType.GPUCompute : BackendType.CPU); }
         catch(Exception) { try { worker=new Worker(ModelLoader.Load(modelAsset),BackendType.CPU); cpu=true; } catch(Exception e) { Message=e.Message; } }
-        if(worker!=null) Message="Modelo carregado. Aguardando camera.";
     }
     void Update() {
         if(paused || worker==null) return;
@@ -75,11 +72,11 @@ public sealed class SentisCardRecognizer : MonoBehaviour, ICardRecognitionSource
             input=new Tensor<float>(new TensorShape(1,3,Size,Size),values);
             worker.Schedule(input); output=worker.PeekOutput() as Tensor<float>;
             if(output==null) throw new InvalidOperationException("Expected float YOLO output.");
-            output.ReadbackRequest(); Message="Lendo cartas\u2026";
+            output.ReadbackRequest(); Message="Lendo cartasÃ¢â‚¬Â¦";
         } catch(Exception e) { Fail(e); }
     }
     List<CardDetection> Decode(float[] a,TensorShape shape) {
-        if(shape.rank!=3 || shape[0]!=1 || shape[1]!=8) throw new InvalidOperationException("Modelo incompat\u00edvel: esperado [1,8,N], quatro classes.");
+        if(shape.rank!=3 || shape[0]!=1 || shape[1]!=8) throw new InvalidOperationException("Modelo incompatÃƒÂ­vel: esperado [1,8,N], quatro classes.");
         var result=new List<CardDetection>(); int n=shape[2];
         for(int i=0;i<n;i++) {
             int cls=0; float score=a[4*n+i];

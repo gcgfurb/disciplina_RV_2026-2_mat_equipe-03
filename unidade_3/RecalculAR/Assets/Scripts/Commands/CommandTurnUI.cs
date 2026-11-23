@@ -3,7 +3,6 @@ using System.Linq;
 using TMPro;
 using UnityEngine;
 
-[DisallowMultipleComponent]
 public sealed class CommandTurnUI : MonoBehaviour
 {
     CommandTurnController turn;
@@ -29,7 +28,7 @@ public sealed class CommandTurnUI : MonoBehaviour
         run=Button("Executar",panel.transform,.32f,.48f,turn.Run);
         check=Button("Verificar",panel.transform,.50f,.66f,turn.Check);
         cancel=Button("Cancelar",panel.transform,.68f,.82f,turn.Cancel);
-        next=Button("Pr\u00f3ximo turno",panel.transform,.84f,.99f,turn.Next);
+        next=Button("PrÃ³ximo turno",panel.transform,.84f,.99f,turn.Next);
         previewRoot=new GameObject("CardPreview",typeof(RectTransform),typeof(UnityEngine.UI.RawImage)); previewRoot.transform.SetParent(root.transform,false);
         preview=previewRoot.GetComponent<UnityEngine.UI.RawImage>(); preview.raycastTarget=false; previewRect=previewRoot.GetComponent<RectTransform>();
         previewRect.anchorMin=previewRect.anchorMax=new Vector2(.5f,.51f); previewRect.pivot=new Vector2(.5f,.5f);
@@ -47,9 +46,9 @@ public sealed class CommandTurnUI : MonoBehaviour
     int FindPlayer(string name) { for(int i=0;i<movement.PlayerCount;i++) if(movement.Player(i).name.Contains(name)) return i; return 0; }
     void Update() {
         if(!root) return;
-        var cardText=string.Join(" \u2192 ",turn.Reader.Sequence.Select(d=>d switch { CardDirection.North=>"Norte", CardDirection.West=>"Oeste",CardDirection.East=>"Leste",_=>"Sul" }));
+        var cardText=string.Join(" â†’ ",turn.Reader.Sequence.Select(d=>d switch { CardDirection.North=>"Norte", CardDirection.West=>"Oeste",CardDirection.East=>"Leste",_=>"Sul" }));
         string selected=movement.Player(turn.Selected).name.Replace("Target","");
-        string state=turn.State switch { CommandTurnState.Preparing=>"Prepara\u00e7\u00e3o",CommandTurnState.Scanning=>"Leitura",CommandTurnState.AwaitingPlacement=>"Posicionamento",CommandTurnState.Result=>"Resultado",_=>"Rodada conclu\u00edda" };
+        string state=turn.State switch { CommandTurnState.Preparing=>"Preparação",CommandTurnState.Scanning=>"Leitura",CommandTurnState.AwaitingPlacement=>"Posicionamento",CommandTurnState.Result=>"Resultado",_=>"Rodada concluída" };
         status.text=$"{selected} | {state}\n{turn.Message}\n"+(turn.EditorTest?"[TESTE EDITOR] ":source.Message+" ")+cardText;
         run.interactable=turn.CanRun; check.interactable=turn.CanCheck;
         cancel.interactable=turn.Locked; next.interactable=turn.State==CommandTurnState.Result;
