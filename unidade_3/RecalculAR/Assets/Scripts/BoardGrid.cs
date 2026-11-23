@@ -56,7 +56,8 @@ public sealed class BoardGrid : MonoBehaviour
     {
         if (!Contains(tile) || IsCorner(tile) || tile == GoalTile || IsBlocked(tile)) return false;
         var movement = GetComponent<BoardMovementRules>();
-        return !movement || !movement.IsPlayerTile(tile);
+        if (movement && movement.IsPlayerTile(tile)) return false;
+        return KeepsGoalReachable(tile, movement);
     }
 
     private void OnDrawGizmosSelected()
@@ -107,5 +108,51 @@ public sealed class BoardGrid : MonoBehaviour
         copy.localScale *= factor;
         copy.position += transform.TransformVector(new Vector3(
             anchor.x - scaledCenter.x, height - bottom, anchor.z - scaledCenter.z));
+    }
+
+
+    private bool KeepsGoalReachable(Vector2Int candidate, BoardMovementRules movement)
+    {
+        // Include the proposed obstacle and search using only legal, orthogonal steps.
+        var blocked = new bool[columns, rows];
+        var reachable = new bool[columns, rows];
+        for (int x = 0; x < columns; x++)
+            for (int y = 0; y < rows; y++)
+                blocked[x, y] = IsBlocked(new Vector2Int(x, y));
+        blocked[candidate.x, candidate.y] = true;
+        Vector2Int goal = GoalTile;
+        if (blocked[goal.x, goal.y]) return false;
+
+        var frontier = new System.Collections.Generic.Queue<Vector2Int>();
+        reachable[goal.x, goal.y] = true;
+        frontier.Enqueue(goal);
+        while (frontier.Count > 0)
+        {
+            Vector2Int current = frontier.Dequeue();
+            VisitReachableTile(current + Vector2Int.left, blocked, reachable, frontier);
+            VisitReachableTile(current + Vector2Int.right, blocked, reachable, frontier);
+            VisitReachableTile(current + Vector2Int.up, blocked, reachable, frontier);
+            VisitReachableTile(current + Vector2Int.down, blocked, reachable, frontier);
+        }
+
+        // Protect all starting corners, plus current and last accepted player tiles.
+        // Accepted tiles remain protected through tracking loss or an invalid move.
+        for (int x = 0; x < columns; x++)
+            for (int y = 0; y < rows; y++)
+            {
+                var tile = new Vector2Int(x, y);
+                if (!reachable[x, y] &&
+                    (IsCorner(tile) || (movement && movement.IsPlayerTile(tile))))
+                    return false;
+            }
+        return true;
+    }
+
+    private void VisitReachableTile(Vector2Int tile, bool[,] blocked, bool[,] reachable,
+        System.Collections.Generic.Queue<Vector2Int> frontier)
+    {
+        if (!Contains(tile) || blocked[tile.x, tile.y] || reachable[tile.x, tile.y]) return;
+        reachable[tile.x, tile.y] = true;
+        frontier.Enqueue(tile);
     }
 }

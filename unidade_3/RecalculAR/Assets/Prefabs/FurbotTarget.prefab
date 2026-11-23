@@ -14,6 +14,8 @@ GameObject:
   - component: {fileID: 4005225113774875309}
   - component: {fileID: 8308257397233892700}
   - component: {fileID: 8843324156551059156}
+  - component: {fileID: 8193137976513869323}
+  - component: {fileID: 363511107394335213}
   m_Layer: 0
   m_Name: FurbotTarget
   m_TagString: Untagged
@@ -166,6 +168,42 @@ MonoBehaviour:
   mCastedBehaviour: {fileID: 4210899831085574817}
   mModelTargetPreview: {fileID: 0}
 --- !u!114 &8843324156551059156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6041026707933227778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
+  mObserverBehaviour: {fileID: 4210899831085574817}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: Furbot
+  mDatasetName: Vuforia/RecalculAR_Models.xml
+  mCastedBehaviour: {fileID: 4210899831085574817}
+  mModelTargetPreview: {fileID: 0}
+--- !u!114 &8193137976513869323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6041026707933227778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
+  mObserverBehaviour: {fileID: 4210899831085574817}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: Furbot
+  mDatasetName: Vuforia/RecalculAR_Models.xml
+  mCastedBehaviour: {fileID: 4210899831085574817}
+  mModelTargetPreview: {fileID: 0}
+--- !u!114 &363511107394335213
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

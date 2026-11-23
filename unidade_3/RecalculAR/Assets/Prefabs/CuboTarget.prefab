@@ -593,6 +593,8 @@ GameObject:
   - component: {fileID: 7987394524545575429}
   - component: {fileID: 6961562093472595420}
   - component: {fileID: 6401047710554518219}
+  - component: {fileID: 2219792700031587498}
+  - component: {fileID: 9188816866413560284}
   m_Layer: 0
   m_Name: CuboTarget
   m_TagString: Untagged
@@ -772,6 +774,42 @@ MonoBehaviour:
   mCastedBehaviour: {fileID: 8465979032265672428}
   mBaseMesh: {fileID: 0}
 --- !u!114 &6401047710554518219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6681898569236997140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1493616031, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.MultiTargetPreview
+  mObserverBehaviour: {fileID: 8465979032265672428}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: CuboAR
+  mDatasetName: Vuforia/RecalculAR.xml
+  mCastedBehaviour: {fileID: 8465979032265672428}
+  mBaseMesh: {fileID: 0}
+--- !u!114 &2219792700031587498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6681898569236997140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1493616031, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.MultiTargetPreview
+  mObserverBehaviour: {fileID: 8465979032265672428}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: CuboAR
+  mDatasetName: Vuforia/RecalculAR.xml
+  mCastedBehaviour: {fileID: 8465979032265672428}
+  mBaseMesh: {fileID: 0}
+--- !u!114 &9188816866413560284
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

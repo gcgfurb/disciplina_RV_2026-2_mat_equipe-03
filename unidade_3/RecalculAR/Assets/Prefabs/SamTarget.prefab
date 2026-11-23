@@ -14,6 +14,8 @@ GameObject:
   - component: {fileID: 2022290978113678110}
   - component: {fileID: 5067291154953403651}
   - component: {fileID: 7713300242196839962}
+  - component: {fileID: 1522825155927972163}
+  - component: {fileID: 1478308252259090209}
   m_Layer: 0
   m_Name: SamTarget
   m_TagString: Untagged
@@ -166,6 +168,42 @@ MonoBehaviour:
   mCastedBehaviour: {fileID: 8522214610486951958}
   mModelTargetPreview: {fileID: 0}
 --- !u!114 &7713300242196839962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6429574491863968803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
+  mObserverBehaviour: {fileID: 8522214610486951958}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: LDTT_Dra_Sam
+  mDatasetName: Vuforia/RecalculAR_Models.xml
+  mCastedBehaviour: {fileID: 8522214610486951958}
+  mModelTargetPreview: {fileID: 0}
+--- !u!114 &1522825155927972163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6429574491863968803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1621554113, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ModelTargetPreview
+  mObserverBehaviour: {fileID: 8522214610486951958}
+  mHiddenRoot: {fileID: 0}
+  mTargetName: LDTT_Dra_Sam
+  mDatasetName: Vuforia/RecalculAR_Models.xml
+  mCastedBehaviour: {fileID: 8522214610486951958}
+  mModelTargetPreview: {fileID: 0}
+--- !u!114 &1478308252259090209
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
